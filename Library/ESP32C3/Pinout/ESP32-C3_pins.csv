@@ -1,0 +1,17 @@
+Part,Pin Number,Pin Name,Side,Order,Pin Type,PinShape
+ESP32-C3,1,5,Left,1,I/O,None
+ESP32-C3,2,6,Left,2,I/O,None
+ESP32-C3,3,7,Left,3,I/O,None
+ESP32-C3,4,8,Left,4,I/O,None
+ESP32-C3,5,9,Left,5,I/O,None
+ESP32-C3,6,10,Left,6,I/O,None
+ESP32-C3,7,20,Left,7,I/O,None
+ESP32-C3,8,21,Left,8,I/O,None
+ESP32-C3,9,5V,Right,1,Power,None
+ESP32-C3,10,GND,Right,2,Power,None
+ESP32-C3,11,3.3V,Right,3,Power,None
+ESP32-C3,12,4,Right,4,I/O,None
+ESP32-C3,13,3,Right,5,I/O,None
+ESP32-C3,14,2,Right,6,I/O,None
+ESP32-C3,15,1,Right,7,I/O,None
+ESP32-C3,16,0,Right,8,I/O,None

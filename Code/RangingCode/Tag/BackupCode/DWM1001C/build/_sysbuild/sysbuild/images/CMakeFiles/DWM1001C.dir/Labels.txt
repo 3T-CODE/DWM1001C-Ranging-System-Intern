@@ -1,0 +1,13 @@
+# Target labels
+ DWM1001C
+# Source files and their labels
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C-complete.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-build.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-configure.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-download.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-install.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-mkdir.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-patch.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-update.rule

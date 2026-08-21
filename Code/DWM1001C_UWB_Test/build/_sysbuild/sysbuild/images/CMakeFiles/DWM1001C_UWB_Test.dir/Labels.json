@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_UWB_Test"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_UWB_Test.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_UWB_Test-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-build.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-download.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-install.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"DWM1001C_UWB_Test"
+		],
+		"name" : "DWM1001C_UWB_Test"
+	}
+}

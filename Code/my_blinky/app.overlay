@@ -1,0 +1,28 @@
+/ {
+	aliases {
+		led0 = &led_1;
+		led1 = &led_2;
+		led2 = &led_3;
+		led3 = &led_4;
+	};
+
+	leds {
+		compatible = "gpio-leds";
+		led_1: led_1 {
+			gpios = <&gpio0 17 GPIO_ACTIVE_LOW>;
+			label = "LED 1";
+		};
+		led_2: led_2 {
+			gpios = <&gpio0 18 GPIO_ACTIVE_LOW>;
+			label = "LED 2";
+		};
+		led_3: led_3 {
+			gpios = <&gpio0 19 GPIO_ACTIVE_LOW>;
+			label = "LED 3";
+		};
+		led_4: led_4 {
+			gpios = <&gpio0 20 GPIO_ACTIVE_LOW>;
+			label = "LED 4";
+		};
+	};
+};

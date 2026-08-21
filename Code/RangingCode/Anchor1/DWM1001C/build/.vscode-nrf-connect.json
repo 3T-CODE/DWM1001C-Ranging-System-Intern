@@ -1,0 +1,24 @@
+{
+  "toolchainPath": "c:\\ncs\\toolchains\\dcbdc366a1",
+  "sdkPath": "c:\\ncs\\v3.4.0",
+  "board": "decawave_dwm1001_dev/nrf52832",
+  "boardDir": "c:\\ncs\\v3.4.0\\zephyr\\boards\\qorvo\\decawave_dwm1001_dev",
+  "boardDirs": [
+    "c:\\ncs\\v3.4.0\\zephyr\\boards\\qorvo\\decawave_dwm1001_dev"
+  ],
+  "optimizations": "debug",
+  "cmakeArgs": [
+    "-DDWM1001C_CONF_FILE=\"prj.conf\"",
+    "-DDWM1001C_DTC_OVERLAY_FILE=\"app.overlay\""
+  ],
+  "confFiles": [
+    "prj.conf"
+  ],
+  "buildDirectory": "build",
+  "kconfigFragments": [],
+  "snippets": [],
+  "dtcOverlays": [
+    "app.overlay"
+  ],
+  "extraDtcOverlays": []
+}

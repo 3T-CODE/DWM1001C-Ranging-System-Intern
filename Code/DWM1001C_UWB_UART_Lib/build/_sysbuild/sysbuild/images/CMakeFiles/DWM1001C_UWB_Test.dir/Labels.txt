@@ -1,0 +1,13 @@
+# Target labels
+ DWM1001C_UWB_Test
+# Source files and their labels
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_UWB_Test
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_UWB_Test.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_UWB_Test-complete.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-build.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-configure.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-download.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-install.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-mkdir.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-patch.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-update.rule

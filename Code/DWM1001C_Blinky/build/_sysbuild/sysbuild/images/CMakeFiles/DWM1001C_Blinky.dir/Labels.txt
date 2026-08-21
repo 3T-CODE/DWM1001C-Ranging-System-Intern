@@ -1,0 +1,13 @@
+# Target labels
+ DWM1001C_Blinky
+# Source files and their labels
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_Blinky
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_Blinky.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_Blinky-complete.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/DWM1001C_Blinky-prefix/src/DWM1001C_Blinky-stamp/DWM1001C_Blinky-build.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/DWM1001C_Blinky-prefix/src/DWM1001C_Blinky-stamp/DWM1001C_Blinky-configure.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/DWM1001C_Blinky-prefix/src/DWM1001C_Blinky-stamp/DWM1001C_Blinky-download.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/DWM1001C_Blinky-prefix/src/DWM1001C_Blinky-stamp/DWM1001C_Blinky-install.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/DWM1001C_Blinky-prefix/src/DWM1001C_Blinky-stamp/DWM1001C_Blinky-mkdir.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/DWM1001C_Blinky-prefix/src/DWM1001C_Blinky-stamp/DWM1001C_Blinky-patch.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/_sysbuild/sysbuild/images/DWM1001C_Blinky-prefix/src/DWM1001C_Blinky-stamp/DWM1001C_Blinky-update.rule

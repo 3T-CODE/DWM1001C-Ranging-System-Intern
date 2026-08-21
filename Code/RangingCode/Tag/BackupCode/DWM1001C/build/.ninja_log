@@ -1,0 +1,19 @@
+# ninja log v7
+11	50	8089863819074663	_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-mkdir	f58dcdc8aa01bf44
+11	50	8089863819074663	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-mkdir	f58dcdc8aa01bf44
+51	87	8089863819445918	_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-download	4b830d600cee0f1a
+51	87	8089863819445918	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-download	4b830d600cee0f1a
+87	125	8089863819827103	_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-update	59a6b486bd52f0b3
+87	125	8089863819827103	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-update	59a6b486bd52f0b3
+126	163	8089863820200306	_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-patch	a57770e72c38676d
+126	163	8089863820200306	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-patch	a57770e72c38676d
+163	200	8089863820570825	_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-configure	f4c6ee0b1571cd60
+163	200	8089863820570825	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-configure	f4c6ee0b1571cd60
+200	3113	8089863820620834	_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-build	624a6b85bd981cb4
+200	3113	8089863820620834	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-build	624a6b85bd981cb4
+3113	3138	8089863849744267	_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-install	ad9fdd6de9807814
+3113	3138	8089863849744267	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-install	ad9fdd6de9807814
+3138	3187	8089863850441186	_sysbuild/sysbuild/images/CMakeFiles/DWM1001C-complete	136bd8ab57308140
+3138	3187	8089863850441186	_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-done	136bd8ab57308140
+3138	3187	8089863850441186	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C-complete	136bd8ab57308140
+3138	3187	8089863850441186	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-done	136bd8ab57308140

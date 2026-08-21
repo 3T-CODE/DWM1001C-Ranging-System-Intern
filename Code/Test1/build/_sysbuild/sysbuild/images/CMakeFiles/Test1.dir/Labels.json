@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/CMakeFiles/Test1"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/CMakeFiles/Test1.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/CMakeFiles/Test1-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-build.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-download.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-install.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"Test1"
+		],
+		"name" : "Test1"
+	}
+}

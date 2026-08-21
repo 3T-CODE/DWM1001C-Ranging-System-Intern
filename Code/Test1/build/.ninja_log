@@ -1,0 +1,11 @@
+# ninja log v7
+35	93	8080567409739844	_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-mkdir	f614f6e71360a528
+35	93	8080567409739844	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-mkdir	f614f6e71360a528
+94	151	8080567410312917	_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-download	60b73295de8c5c65
+94	151	8080567410312917	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-download	60b73295de8c5c65
+151	208	8080567410896252	_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-update	e74dd8a8518bc3a1
+151	208	8080567410896252	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-update	e74dd8a8518bc3a1
+209	270	8080567411515447	_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-patch	8d9d3c60d829bc
+209	270	8080567411515447	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-patch	8d9d3c60d829bc
+270	324	8080567412056324	_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-configure	a84b01de3ecb5ff
+270	324	8080567412056324	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-configure	a84b01de3ecb5ff

@@ -1,0 +1,7 @@
+default: Test1
+build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build
+domains:
+  - name: Test1
+    build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/Test1
+flash_order:
+  - Test1

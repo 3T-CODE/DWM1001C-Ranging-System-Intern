@@ -1,0 +1,13 @@
+# Target labels
+ my_blinky
+# Source files and their labels
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/CMakeFiles/my_blinky
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/CMakeFiles/my_blinky.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/CMakeFiles/my_blinky-complete.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-build.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-configure.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-download.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-install.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-mkdir.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-patch.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-update.rule

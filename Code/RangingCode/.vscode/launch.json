@@ -1,0 +1,46 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Anchor 1",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "gdbPath": "C:/ncs/toolchains/dcbdc366a1/opt/zephyr-sdk/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gdb.exe",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/Anchor1/DWM1001C/build/DWM1001C/zephyr/zephyr.elf",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/nrf52.cfg"
+            ],
+            "interface": "swd",
+            "runToEntryPoint": "main",
+            "liveWatch": {
+            "enabled": true,
+            "samplesPerSecond": 4
+            }
+        },
+        {
+            "name": "Debug Tag",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "gdbPath": "C:/ncs/toolchains/dcbdc366a1/opt/zephyr-sdk/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gdb.exe",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/Tag/DWM1001C/build/DWM1001C/zephyr/zephyr.elf",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/nrf52.cfg"
+            ],
+            "interface": "swd",
+            "runToEntryPoint": "main"
+        },
+        {
+            "type": "nrf-connect",
+            "request": "launch",
+            "name": "Launch DWM1001C/build/DWM1001C",
+            "config": "${workspaceFolder}/Anchor1/DWM1001C/build/DWM1001C",
+            "runToEntryPoint": "main"
+        }
+    ]
+}

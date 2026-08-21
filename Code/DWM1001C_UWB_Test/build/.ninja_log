@@ -1,0 +1,19 @@
+# ninja log v7
+29	88	8081215092404761	_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-mkdir	ffcf02ccf343bebc
+29	88	8081215092404761	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-mkdir	ffcf02ccf343bebc
+89	137	8081215092885121	_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-download	18335382404805d0
+89	137	8081215092885121	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-download	18335382404805d0
+137	185	8081215093370100	_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-update	b3e7a4743b1b2b6c
+137	185	8081215093370100	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-update	b3e7a4743b1b2b6c
+185	234	8081215093870650	_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-patch	44079efa95d1c73f
+185	234	8081215093870650	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-patch	44079efa95d1c73f
+235	284	8081215094363931	_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-configure	76203f5815227197
+235	284	8081215094363931	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-configure	76203f5815227197
+284	4475	8081215094412696	_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-build	e7bcc9ab73b507b9
+284	4475	8081215094412696	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-build	e7bcc9ab73b507b9
+4475	4506	8081215136327071	_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-install	cd2663373e3b6bce
+4475	4506	8081215136327071	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-install	cd2663373e3b6bce
+4506	4570	8081215137226652	_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_UWB_Test-complete	e7ab770ef2619d01
+4506	4570	8081215137226652	_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-done	e7ab770ef2619d01
+4506	4570	8081215137226652	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C_UWB_Test-complete	e7ab770ef2619d01
+4506	4570	8081215137226652	C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/_sysbuild/sysbuild/images/DWM1001C_UWB_Test-prefix/src/DWM1001C_UWB_Test-stamp/DWM1001C_UWB_Test-done	e7ab770ef2619d01

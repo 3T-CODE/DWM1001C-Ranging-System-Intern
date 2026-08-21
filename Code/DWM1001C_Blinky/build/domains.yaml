@@ -1,0 +1,7 @@
+default: DWM1001C_Blinky
+build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build
+domains:
+  - name: DWM1001C_Blinky
+    build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_Blinky/build/DWM1001C_Blinky
+flash_order:
+  - DWM1001C_Blinky

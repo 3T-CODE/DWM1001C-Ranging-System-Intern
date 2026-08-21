@@ -1,0 +1,13 @@
+# Target labels
+ Test1
+# Source files and their labels
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/CMakeFiles/Test1
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/CMakeFiles/Test1.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/CMakeFiles/Test1-complete.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-build.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-configure.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-download.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-install.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-mkdir.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-patch.rule
+C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/Test1/build/_sysbuild/sysbuild/images/Test1-prefix/src/Test1-stamp/Test1-update.rule

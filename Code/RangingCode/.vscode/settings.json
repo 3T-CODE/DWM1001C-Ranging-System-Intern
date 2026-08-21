@@ -1,0 +1,9 @@
+{
+    "nrf-connect.applications": [
+        "${workspaceFolder}\\Anchor1\\DWM1001C",
+        "${workspaceFolder}\\Tag\\DWM1001C"
+    ],
+    "nrf-connect.debugging.bindings": {
+        "${workspaceFolder}/Anchor1/DWM1001C/build/DWM1001C": "Launch DWM1001C/build/DWM1001C"
+    }
+}

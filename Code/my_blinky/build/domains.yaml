@@ -1,0 +1,7 @@
+default: my_blinky
+build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build
+domains:
+  - name: my_blinky
+    build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/my_blinky
+flash_order:
+  - my_blinky

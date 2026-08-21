@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/CMakeFiles/DWM1001C-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-build.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-download.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-install.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/_sysbuild/sysbuild/images/DWM1001C-prefix/src/DWM1001C-stamp/DWM1001C-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"DWM1001C"
+		],
+		"name" : "DWM1001C"
+	}
+}

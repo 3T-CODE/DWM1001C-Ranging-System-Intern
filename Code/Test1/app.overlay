@@ -1,0 +1,99 @@
+/ {
+	aliases {
+		led0 = &custom_led;
+	};
+
+	leds {
+		compatible = "gpio-leds";
+		custom_led: led_12 {
+			gpios = <&gpio0 12 GPIO_ACTIVE_HIGH>;
+			label = "DWM1001C Pin 12 LED";
+		};
+	};
+};
+
+&pinctrl {
+	uart0_default: uart0_default {
+		group1 {
+			psels = <NRF_PSEL(UART_TX, 0, 5)>,
+				    <NRF_PSEL(UART_RX, 0, 11)>;
+		};
+	};
+
+	uart0_sleep: uart0_sleep {
+		group1 {
+			psels = <NRF_PSEL(UART_TX, 0, 5)>,
+				    <NRF_PSEL(UART_RX, 0, 11)>;
+			low-power-enable;
+		};
+	};
+};
+
+&uart0 {
+	status = "okay";
+	current-speed = <115200>;
+	pinctrl-0 = <&uart0_default>;
+	pinctrl-1 = <&uart0_sleep>;
+	pinctrl-names = "default", "sleep";
+};
+
+/*
+ * app.overlay additions for DWM1001C on its internal nRF52832.
+ *
+ * Fixed DWM1001C internal connections:
+ *   P0.16 = DW1000 SCK
+ *   P0.20 = DW1000 MOSI
+ *   P0.18 = DW1000 MISO
+ *   P0.17 = DW1000 CS
+ *   P0.24 = DW1000 RESETn
+ *   P0.19 = DW1000 IRQ
+ *
+ * Keep your existing UART/LED overlay and add this block.
+ */
+
+&pinctrl {
+    dw_spi1_default: spi1_default {
+        group1 {
+            psels = <NRF_PSEL(SPIM_SCK, 0, 16)>,
+                    <NRF_PSEL(SPIM_MOSI, 0, 20)>,
+                    <NRF_PSEL(SPIM_MISO, 0, 18)>;
+        };
+    };
+
+    dw_spi1_sleep: spi1_sleep {
+        group1 {
+            psels = <NRF_PSEL(SPIM_SCK, 0, 16)>,
+                    <NRF_PSEL(SPIM_MOSI, 0, 20)>,
+                    <NRF_PSEL(SPIM_MISO, 0, 18)>;
+            low-power-enable;
+        };
+    };
+};
+
+
+/* nRF52832 SPIM1 -> DW1000 */
+&spi1 {
+    status = "okay";
+
+    /* Gán cấu hình chân SPI vào spi1 */
+    pinctrl-0 = <&dw_spi1_default>;
+    pinctrl-1 = <&dw_spi1_sleep>;
+    pinctrl-names = "default", "sleep";
+
+    /* DWM1001C: P0.17 -> DW1000 SPICSn, active low */
+    cs-gpios = <&gpio0 17 GPIO_ACTIVE_LOW>;
+
+    /* Cấp cả 2 label dw1000_spi và dw1000 để file C gọi không bị lỗi */
+/* Sử dụng một label duy nhất, tránh trùng lặp với mặc định của board */
+    my_dw1000: dw1000@0 {
+        compatible = "zephyr,spi-device";
+        reg = <0>;
+        spi-max-frequency = <8000000>;
+
+        reset-gpios = <&gpio0 24 GPIO_ACTIVE_LOW>;
+        irq-gpios = <&gpio0 19 GPIO_ACTIVE_HIGH>;
+        label = "DW1000";
+    };
+};
+
+

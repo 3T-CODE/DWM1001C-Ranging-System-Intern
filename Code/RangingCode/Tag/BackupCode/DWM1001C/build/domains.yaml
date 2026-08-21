@@ -1,0 +1,7 @@
+default: DWM1001C
+build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build
+domains:
+  - name: DWM1001C
+    build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/RangingCode/Tag/DWM1001C/build/DWM1001C
+flash_order:
+  - DWM1001C

@@ -1,0 +1,7 @@
+default: DWM1001C_UWB_Test
+build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build
+domains:
+  - name: DWM1001C_UWB_Test
+    build_dir: C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/DWM1001C_UWB_Test/build/DWM1001C_UWB_Test
+flash_order:
+  - DWM1001C_UWB_Test

@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/CMakeFiles/my_blinky"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/CMakeFiles/my_blinky.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/CMakeFiles/my_blinky-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-build.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-download.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-install.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Crypt/Documents/InternProject/UWB_Propject/Code/my_blinky/build/_sysbuild/sysbuild/images/my_blinky-prefix/src/my_blinky-stamp/my_blinky-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"my_blinky"
+		],
+		"name" : "my_blinky"
+	}
+}
